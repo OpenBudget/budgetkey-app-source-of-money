@@ -1,3 +1,5 @@
+> **This repository is archived.** The income page (״מקור הכסף״), at https://next.obudget.org/income, is now part of [budgetkey-app](https://github.com/OpenBudget/budgetkey-app) (`projects/budgetkey/src/app/income`, see its README), since OpenBudget/budgetkey-app#42. Its data freshness check moved there too, and its open issues were transferred there.
+
 # Source of Money
 
 ## What is this?
